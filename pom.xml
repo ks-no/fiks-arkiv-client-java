@@ -30,10 +30,10 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <jaxb-runtime.version>4.0.10</jaxb-runtime.version>
         <jakarta.bind-api.version>4.0.6</jakarta.bind-api.version>
-        <maven-enforcer-plugin.version>3.7.0</maven-enforcer-plugin.version>
+        <maven-enforcer-plugin.version>3.8.0</maven-enforcer-plugin.version>
         <junit.jupiter.version>6.1.3</junit.jupiter.version>
         <kotest.version>5.0.0</kotest.version>
-        <logback.version>1.6.8</logback.version>
+        <logback.version>1.6.10</logback.version>
         <kotlin-logging.version>3.0.5</kotlin-logging.version>
 
         <connection>scm:git:git@github.com:ks-no/fiks-arkiv-client-java.git</connection>
